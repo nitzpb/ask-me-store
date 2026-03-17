@@ -1,0 +1,12 @@
+{
+  "steps": [
+    {
+      "name": "Install",
+      "command": "npm install"
+    },
+    {
+      "name": "Build",
+      "command": "npm run build"
+    }
+  ]
+}
